@@ -1,15 +1,12 @@
 # Tuberculosis Detection from Chest X-Rays Using DenseNet and ResNet
 
-**Topic 7** from the supplied final-year project list. This is a complete, runnable research prototype that compares ImageNet-initialized **DenseNet121** and **ResNet50** for the NLM chest-radiograph task and measures transfer between the Shenzhen and Montgomery County collections. It includes official-source data acquisition, reproducible splits, training/evaluation, metrics with uncertainty intervals, a local inference API and upload demo, tests, project report, model card and data provenance notes.
+from the supplied final-year project list. This is a complete, runnable research prototype that compares ImageNet-initialized **DenseNet121** and **ResNet50** for the NLM chest-radiograph task and measures transfer between the Shenzhen and Montgomery County collections. It includes official-source data acquisition, reproducible splits, training/evaluation, metrics with uncertainty intervals, a local inference API and upload demo, tests, project report, model card and data provenance notes.
 
 > **Research-only scope.** Labels distinguish normal images from images marked abnormal/TB-associated in the collection. This is not a validated TB diagnosis, medical device, or replacement for radiologist assessment, laboratory testing or clinical judgement. Do not use its outputs for patient care.
 
 ## Devlify
 
-An academic project in the [Devlify GitHub collection](https://github.com/devlify-marketplace).
-
-[Visit Devlify](https://devlify.com.ng) · [Browse the marketplace](https://devlify.com.ng/marketplace)
-
+[Visit Devlify](https://devlify.com.ng) · 
 ## What is included
 
 - `scripts/download_dataset.py` — retrieves the official NLM PNG files directly, verifies each image, and writes a SHA-256 inventory. The multi-gigabyte source data are **not** included in this code bundle.
